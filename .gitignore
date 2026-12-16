@@ -1,0 +1,11 @@
+/data/
+*.zip
+*.parquet
+*.csv
+*.xlsx
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+venv/
